@@ -1,0 +1,15 @@
+rules_version = '2';
+
+// Firebase Console → Firestore Database → Rules бөлімінде жарияланған ережелер.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Әр пайдаланушы тек өз деректерін оқи және өзгерте алады
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      match /{subcollection}/{docId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}

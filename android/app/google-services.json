@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "135072735870",
+    "project_id": "qarjy-ffa57",
+    "storage_bucket": "qarjy-ffa57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135072735870:android:b7b016bca5f8b3a1a7ee2f",
+        "android_client_info": {
+          "package_name": "kz.sabyr.qarjy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBloIr2Wtk-skM5ZLpV26wTKNqLYV4xYik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
